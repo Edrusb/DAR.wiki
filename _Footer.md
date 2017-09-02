@@ -1,0 +1,1 @@
+... migration completed. Both GIT repository are active now, documentation inside dar/libdar is up to date :)
