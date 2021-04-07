@@ -1,1 +1,1 @@
-... migration completed. Both GIT repository are active now, documentation inside dar/libdar is up to date :)
+... migration completed. Both GIT repositories are now active, documentation inside dar/libdar is up to date :)
